@@ -149,8 +149,8 @@ ul, ol { padding: 0; list-style: none; }
 .feature__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: clamp(48px, 5vw, 72px); background: #f6f4ec; }
 
 .screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 6vw; margin-top: clamp(64px, 7vw, 104px); }
-.screens img { width: 100%; max-width: 348px; border-radius: 20px; }
-.screens p { margin-top: 20px; max-width: 348px; }
+.screens img { width: 100%; max-width: 390px; border-radius: 20px; }
+.screens p { margin-top: 20px; max-width: 390px; }
 .screens strong { display: block; font-weight: 500; color: var(--gold); }
 
 .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 6vw; margin-top: clamp(64px, 7vw, 104px); }
