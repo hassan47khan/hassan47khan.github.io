@@ -4,7 +4,7 @@ My personal site: who I am, three projects (Trimly, SubTrak, a movie recommender
 
 ## Stack
 
-Vite + TypeScript, no framework. One HTML page (`index.html`), one stylesheet (`src/style.css`) and one script (`src/main.ts`). The page is fully readable without JavaScript; the script adds the entrances, the pinned project stage, the Trimly replay and video, and the contact form.
+Vite + TypeScript, no framework. One HTML page (`index.html`), one stylesheet (`src/style.css`) and one script (`src/main.ts`). The page is fully readable without JavaScript; the script adds the entrances, the Trimly replay and ad, and the contact form.
 
 ## Commands
 
@@ -29,5 +29,7 @@ Every push to `main` runs `.github/workflows/deploy.yml`: `npm ci`, typecheck, b
 
 `prefers-reduced-motion: reduce` is handled in two places:
 
-- **CSS** turns off animations and near-zeroes transitions, shows entrance content immediately, and stops the wordmark scaling.
-- **TypeScript** reads the preference once at start-up and then skips the IntersectionObserver entrances, the scroll-linked wordmark transforms and the staggered chat replay, uses instant instead of smooth scrolling for the work index, and does not autoplay the Trimly ad (the Play button still starts it).
+- **CSS** turns off animations, near-zeroes transitions and shows entrance content immediately.
+- **TypeScript** reads the preference once at start-up and then skips the entrances and the staggered chat replay.
+
+Neither video autoplays. The Trimly ad downloads only when someone presses play; the SubTrak pitch loads just its metadata up front.

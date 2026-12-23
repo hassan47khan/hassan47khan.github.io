@@ -38,13 +38,11 @@
 </header>
 
 <section class="hero" aria-labelledby="hero-name">
-  <!-- TODO(hassan): you may swap some of the historical photos (here and on the projects) for real screenshots or demos. -->
   <img class="hero__photo" src="assets/switchboard.jpg" width="1600" height="1230" alt="Rows of telephone switchboard operators of the Women's Army Corps at their boards, 1940s: the first agents who answered every call" fetchpriority="high">
   <div class="hero__text">
-    <p class="eyebrow">Software · AI · Security</p>
     <h1 class="hero__name" id="hero-name">Hassan Khan</h1>
     <p class="hero__lead">Aspiring software and AI engineer.</p>
-    <p class="hero__meta">CS student at Farmingdale. Building AI agents, full-stack applications, and systems that hold up beyond the demo.</p>
+    <p class="hero__meta">CS student at Farmingdale and AI Engineering Fellow at CodePath. Building AI agents, full-stack applications, and systems that hold up beyond the demo.</p>
     <p class="hero__actions">
       <a class="btn" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
       <a class="btn btn--ghost" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -57,30 +55,56 @@
 </section>
 
 <main>
-<dl class="facts">
-  <div><dt>Focus</dt><dd>AI &amp; software engineering</dd></div>
-  <div><dt>Currently</dt><dd>CS student · CodePath fellow</dd></div>
-  <div><dt>Looking ahead</dt><dd>2027 internships</dd></div>
-</dl>
-
 <section class="work" id="work" aria-labelledby="work-title">
-  <div class="head" data-rise>
-    <div>
-      <p class="eyebrow">01 / Selected projects</p>
-      <h2 class="head__title" id="work-title">Selected work</h2>
-    </div>
-    <p class="head__aside">From an idea to the details that make it work.</p>
-  </div>
+  <h2 class="head__title" id="work-title" data-rise>Selected work</h2>
 
-  <article class="project" data-video="trimly" aria-labelledby="p-trimly">
+  <article class="feature" aria-labelledby="p-subtrak">
+    <div class="feature__intro" data-rise-group>
+      <div>
+        <h3 id="p-subtrak">SubTrak</h3>
+        <p class="feature__lead">A privacy-first app that tracks your subscriptions, with no bank login.</p>
+      </div>
+      <div class="feature__role">
+        <p>I was project manager for our team of four in Farmingdale's CSC 325 capstone, finished in December 2026. It warns you before a trial converts, a plan renews or a price goes up.</p>
+        <p>I also built the app's component library and navigation, the Gmail and AI extraction pipeline, email, reminders and push, and the deployment to Render.</p>
+        <p><a href="https://github.com/hassan47khan/Capstone-Project">See the SubTrak repository</a></p>
+      </div>
+    </div>
+
+    <video class="feature__video" id="subtrak-video" data-rise controls playsinline preload="metadata" poster="assets/subtrak-pitch.jpg" width="1920" height="1080" aria-label="SubTrak's 20-second pitch: a year of subscriptions adds up to $1,550.34, SubTrak finds them in your Gmail, waits for you to confirm, and warns you before a trial ends or a price goes up.">
+      <source src="assets/subtrak-pitch.mp4" type="video/mp4">
+    </video>
+
+    <ul class="screens" data-rise-group>
+      <li>
+        <img src="assets/subtrak-home.webp" width="348" height="690" alt="SubTrak home screen: $129.20 a month across 8 active subscriptions, a bar chart by category, and alerts for a Hulu trial and a Netflix price increase" loading="lazy">
+        <p><strong>One real total.</strong> Every charge, split by category, with trials and price rises flagged.</p>
+      </li>
+      <li>
+        <img src="assets/subtrak-review.webp" width="348" height="690" alt="SubTrak review screen: details the AI read from a Hulu trial email, each with a confidence score, and an uncertain trial end date highlighted for the user to check" loading="lazy">
+        <p><strong>AI drafts, you approve.</strong> It reads receipt emails and flags what it is unsure of. Nothing is saved until you confirm.</p>
+      </li>
+      <li>
+        <img src="assets/subtrak-calendar.webp" width="348" height="690" alt="SubTrak calendar for December 2026: dots on each renewal day and $164.68 due that month" loading="lazy">
+        <p><strong>Every renewal, dated.</strong> See what is due this month before it leaves your account.</p>
+      </li>
+    </ul>
+
+    <dl class="figures" data-rise-group>
+      <div><dt>backend tests, covering 97.7% of the code</dt><dd>1,682</dd></div>
+      <div><dt>of values shown by the AI were right, on 28 labelled emails</dt><dd>99%</dd></div>
+      <div><dt>pull requests merged by the team</dt><dd>120+</dd></div>
+    </dl>
+    <p class="project__stack">Django REST Framework · MongoDB · React Native and Expo · TypeScript · Celery and Redis · Claude API</p>
+  </article>
+
+  <article class="project project--wide" data-video="trimly" aria-labelledby="p-trimly">
     <div class="project__text">
-      <p class="project__kind">01 / AI agents · Full-stack SaaS</p>
       <h3 id="p-trimly">Trimly</h3>
       <p>A multi-tenant booking platform I built on my own for independent salons and barbershops. Its AI agents answer clients over SMS, WhatsApp, email and voice, at any hour, and book them in.</p>
       <p>I shipped Claude tool-use agents with Zod-validated inputs, webhook idempotency guards so a retried webhook never books twice, Stripe billing and real-time Socket.io streaming, all wrapped as a native app with Capacitor.</p>
       <p class="project__status"><span class="badge">On hold</span> Paused while I focus on college coursework.</p>
-      <!-- TODO(hassan): add a real metric here (bookings handled, tenants, uptime) if you have one you can stand behind. -->
-      <p class="project__stack">React 19 · TypeScript · Node.js · PostgreSQL · Claude API<!-- TODO(hassan): add a live demo and/or architecture write-up link here, like the Repository links below. --></p>
+      <p class="project__stack">React 19 · TypeScript · Node.js · PostgreSQL · Claude API</p>
     </div>
     <figure class="project__figure">
       <div class="video">
@@ -115,34 +139,8 @@
     </figure>
   </article>
 
-  <article class="project" aria-labelledby="p-subtrak">
+  <article class="project project--flip" aria-labelledby="p-movies">
     <div class="project__text">
-      <p class="project__kind">02 / Mobile · Team leadership</p>
-      <h3 id="p-subtrak">SubTrak</h3>
-      <p>A mobile app that tracks every subscription you pay for and flags the ones you have stopped using. I am the project manager for our team in Farmingdale's CSC 325 capstone.</p>
-      <p>I run sprint planning and the backlog across a Django REST Framework backend, MongoDB and a React Native app.</p>
-      <p class="project__status"><span class="badge">In progress</span> Team capstone project.</p>
-      <p class="project__stack">Django REST Framework · MongoDB · React Native · <a href="https://github.com/hassan47khan/Capstone-Project">Repository</a></p>
-    </div>
-    <figure class="project__figure">
-      <img src="assets/ledger.jpg" width="1066" height="1600" alt="A handwritten page of a merchant's account ledger from Pittsboro, North Carolina, 1830s" loading="lazy">
-      <div class="ui ui--subs" data-ui>
-        <div class="ui__bar"><span>This month</span><span class="ui__num">$59.95</span></div>
-        <ul class="subs">
-          <li><span>Spotify Premium</span><span class="ui__soft">Nov 2</span><span class="ui__num">$11.99</span></li>
-          <li class="subs__flag"><span>Hulu</span><span class="ui__soft">Nov 3</span><span class="ui__num">$9.99</span></li>
-          <li><span>Netflix Standard</span><span class="ui__soft">Nov 9</span><span class="ui__num">$17.99</span></li>
-          <li><span>iCloud+ 50 GB</span><span class="ui__soft">Nov 14</span><span class="ui__num">$2.99</span></li>
-          <li><span>Xbox Game Pass</span><span class="ui__soft">Nov 21</span><span class="ui__num">$16.99</span></li>
-        </ul>
-        <p class="subs__note">You haven't opened Hulu in 41 days. Cancel before Nov 3 to keep $9.99 a month.</p>
-      </div>
-    </figure>
-  </article>
-
-  <article class="project" aria-labelledby="p-movies">
-    <div class="project__text">
-      <p class="project__kind">03 / Machine learning · API</p>
       <h3 id="p-movies">Movie recommender</h3>
       <p>A REST API that suggests films from what you have already rated, trained with collaborative filtering on the MovieLens dataset.</p>
       <p>I added backend caching and reworked the data pipeline so answers come back quickly under load.</p>
@@ -167,14 +165,13 @@
 
 <section class="about" id="about" aria-labelledby="about-title">
   <div class="about__side" data-rise>
-    <p class="eyebrow">02 / Behind the work</p>
     <h2 class="head__title" id="about-title">A note from me</h2>
-    <img class="about__face" src="assets/avatar.jpg" width="600" height="600" alt="Portrait of Hassan Khan" loading="lazy">
+    <img class="about__face" src="assets/headshot.jpg" width="1448" height="1086" alt="Portrait of Hassan Khan" loading="lazy">
   </div>
   <div class="about__body">
     <div class="about__letter" data-rise-group>
       <p class="about__first">I'm a third-year computer science student at Farmingdale State College, with a 3.6 GPA and places on the President's List and the Dean's List. I learn by building, and I like owning the whole stack.</p>
-      <p>That means caring about how an agent decides what to do, where its data lives, how it gets billed and where it can break. Trimly taught me most of that, one webhook at a time.</p>
+      <p>That means caring about how an agent decides what to do, where its data lives, how it gets billed and where it can break. Trimly taught me most of that, one webhook at a time. SubTrak taught me to do it with a team.</p>
       <p>Before software I spent my time on cybersecurity and digital forensics, and it still shapes how I build: I assume the input is hostile and check it before anything acts on it.</p>
       <p>I'm the first in my family to go to college, so I've worked most of this out on my own. This fall I'm an AI Engineering Fellow at CodePath, and I'm a member of the Cybersecurity Club and the South Asian Student Association.</p>
       <p>I'm looking for internships in software engineering, AI and ML, or security, ideally on a team that works on infrastructure, agents or applied ML. I'm always glad to talk about AI, security, or breaking into tech as a first-gen student.</p>
@@ -184,13 +181,7 @@
 </section>
 
 <section class="stack" id="stack" aria-labelledby="stack-title">
-  <div class="head" data-rise>
-    <div>
-      <p class="eyebrow">03 / Skills &amp; experience</p>
-      <h2 class="head__title" id="stack-title">Tools &amp; record</h2>
-    </div>
-    <p class="head__aside">The foundations behind the work.</p>
-  </div>
+  <h2 class="head__title" id="stack-title" data-rise>Tools &amp; record</h2>
   <div class="stack__cols">
     <div class="stack__col" data-rise-group>
       <h3>Where I've been</h3>
@@ -198,54 +189,56 @@
         <img src="assets/codepath-ai110.jpg" width="1600" height="900" alt="Hassan Khan's CodePath AI110 engineer card, dated 16 September 2026" loading="lazy">
         <figcaption>Day one of CodePath AI110, 16 September 2026.</figcaption>
       </figure>
-      <p class="group">Experience</p>
+      <h4 class="group">Experience</h4>
       <ul class="rows">
         <li><span>Frontend Checkout Team Associate, Walmart</span><span>Jul 2026 – present</span></li>
         <!-- TODO(hassan): add what you work on at Walmart (no bullets added on your behalf). -->
       </ul>
-      <p class="group">Education</p>
+      <h4 class="group">Education</h4>
       <ul class="rows">
         <li><span>B.S. Computer Science, Farmingdale State College</span><span>May 2028</span></li>
         <li><span>GPA 3.6, President's List and Dean's List</span><span>2025–26</span></li>
         <li><span>AI Engineering Fellow, CodePath AI110</span><span>Fall 2026</span></li>
       </ul>
-      <p class="group">Certificates</p>
+      <h4 class="group">Certificates</h4>
       <ul class="rows">
         <li><span><img class="rows__icon" src="assets/aws-cloud-101.png" width="16" height="16" alt="AWS Educate Cloud Computing 101 badge">AWS Educate: Cloud Computing 101</span><span>Sep 2026</span></li>
         <li><span>LinkedIn Learning: GitHub</span><span>Sep 2026</span></li>
         <li><span>Cisco: Data Science Essentials with Python</span><span>Aug 2026</span></li>
       </ul>
-      <p class="group">Community</p>
+      <h4 class="group">Community</h4>
       <ul class="rows">
-        <li><span>Cybersecurity Club</span><span>Farmingdale</span></li>
-        <li><span>South Asian Student Association</span><span>Farmingdale</span></li>
+        <li><span>Farmingdale Cybersecurity Club</span></li>
+        <li><span>Farmingdale South Asian Student Association</span></li>
       </ul>
     </div>
     <div class="stack__col" data-rise-group>
       <h3>What I build with</h3>
-      <p class="group">Languages</p>
+      <h4 class="group">Languages</h4>
       <ul class="rows">
-        <li><span>TypeScript</span><span>Trimly</span></li>
+        <li><span>TypeScript</span><span>Trimly, SubTrak</span></li>
         <li><span>JavaScript</span><span>Node.js, React</span></li>
-        <li><span>Python</span><span>Recommender, CodePath</span></li>
+        <li><span>Python</span><span>SubTrak, recommender</span></li>
         <li><span>Java</span><span>JavaFX coursework</span></li>
         <li><span>SQL</span><span>Trimly, recommender</span></li>
       </ul>
-      <p class="group">Web and backend</p>
+      <h4 class="group">Web and backend</h4>
       <ul class="rows">
         <li><span>React 19 and React Native</span><span>Trimly, SubTrak</span></li>
         <li><span>Node.js</span><span>Trimly</span></li>
         <li><span>Django REST Framework</span><span>SubTrak</span></li>
         <li><span>Stripe, Socket.io, Capacitor</span><span>Trimly</span></li>
+        <li><span>Expo, Celery, Redis</span><span>SubTrak</span></li>
       </ul>
-      <p class="group">AI and data</p>
+      <h4 class="group">AI and data</h4>
       <ul class="rows">
         <li><span>Claude tool-use agents</span><span>Trimly</span></li>
         <li><span>Zod-validated tool inputs</span><span>Trimly</span></li>
+        <li><span>AI extraction with human review</span><span>SubTrak</span></li>
         <li><span>Collaborative filtering</span><span>MovieLens</span></li>
         <li><span>PostgreSQL and MongoDB</span><span>Trimly, SubTrak</span></li>
       </ul>
-      <p class="group">Security and tools</p>
+      <h4 class="group">Security and tools</h4>
       <ul class="rows">
         <li><span>Cybersecurity and digital forensics</span></li>
         <li><span>Git, GitHub, CI/CD</span><span>Daily</span></li>
@@ -257,9 +250,11 @@
 
 <section class="contact" id="contact" aria-labelledby="contact-title" data-mail-user="hassan.c.khan" data-mail-host="outlook.com">
   <div class="contact__inner">
-    <p class="eyebrow" data-rise>04 / A conversation starts here</p>
+    <div class="contact__side">
     <h2 class="contact__title" id="contact-title" data-rise>Say hello</h2>
     <p class="contact__prompt" data-rise><span>Open to 2027 internships.</span> Let's talk about your team.</p>
+    </div>
+    <div class="contact__main">
     <!-- Shown by main.ts: without JS there is no address to send to, so the rows below fall back to LinkedIn. -->
     <form class="contact__form" novalidate hidden>
       <div class="field">
@@ -277,6 +272,7 @@
       <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/hassan-khan-03a095386/">in/hassan-khan-03a095386</a></dd></div>
       <div><dt>GitHub</dt><dd><a href="https://github.com/hassan47khan">github.com/hassan47khan</a></dd></div>
     </dl>
+    </div>
   </div>
 </section>
 </main>
@@ -290,7 +286,6 @@
   <p class="foot__name" aria-hidden="true">Hassan Khan</p>
   <p class="credits">© 2026 Hassan Khan. Pictures via Wikimedia Commons:
     <a href="https://commons.wikimedia.org/w/index.php?curid=131249837">WAC telephone switchboard operators</a> by PhotosNormandie, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>;
-    <a href="https://commons.wikimedia.org/wiki/File:Pittsboro_Merchant_Business_Ledger_-_DPLA_-_4cbfce8f8f08c14f851ab74af046c082_(page_258).jpg">Pittsboro Merchant Business Ledger</a>, public domain;
     <a href="https://commons.wikimedia.org/wiki/File:The_Rialto_Theatre_building_in_Alamosa,_Colorado_LCCN2015632588.tif">The Rialto Theatre, Alamosa</a> by Carol M. Highsmith, public domain;
     <a href="https://commons.wikimedia.org/wiki/File:Long_Island_Landsat_Mosaic.jpg">Long Island Landsat mosaic</a>, NASA, public domain.</p>
 </footer>
